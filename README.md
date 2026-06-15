@@ -61,7 +61,7 @@ terraform-lab/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/terraform-lab.git
+git clone https://github.com/iMohammedJameel/terraform-aws-lab.git
 cd terraform-lab
 ```
 
