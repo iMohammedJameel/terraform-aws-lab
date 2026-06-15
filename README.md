@@ -198,8 +198,8 @@ Confirm with `yes` — all 7 resources will be destroyed.
 
 **Configure credentials & verify identity**
 
-![aws configure](Screenshots/Screenshot%202026-06-15%20145046.png)
-![aws sts get-caller-identity](Screenshots/Screenshot%202026-06-15%20145107.png)
+![aws configure](Screenshots/7.png)
+![aws sts get-caller-identity](Screenshots/8.png)
 
 ---
 
@@ -207,21 +207,23 @@ Confirm with `yes` — all 7 resources will be destroyed.
 
 **`terraform init` — downloads AWS provider v6.49.0 and initializes modules**
 
-![terraform init](Screenshots/Screenshot%202026-06-15%20145148.png)
+![terraform init](Screenshots/9.png)
 
 **`terraform plan` — EC2 instance plan**
 
-![plan ec2](Screenshots/Screenshot%202026-06-15%20145228.png)
+![plan ec2](Screenshots/10.png)
 
 **`terraform plan` — tags, user_data, Security Group details**
 
-![plan sg egress](Screenshots/Screenshot%202026-06-15%20145245.png)
-![plan sg ingress](Screenshots/Screenshot%202026-06-15%20145258.png)
+![plan sg egress](Screenshots/11.png)
+![plan sg ingress](Screenshots/12.png)
 
 **`terraform plan` — IGW, Route Table, Subnet, VPC**
 
-![plan igw rt](Screenshots/Screenshot%202026-06-15%20154112.png)
-![plan subnet vpc](Screenshots/Screenshot%202026-06-15%20154133.png)
+![plan igw rt](Screenshots/13.png)
+![plan subnet vpc](Screenshots/14.png)
+![plan subnet vpc](Screenshots/15.png)
+
 
 ---
 
@@ -229,11 +231,11 @@ Confirm with `yes` — all 7 resources will be destroyed.
 
 **Plan summary: 7 resources to add → `yes` → apply complete**
 
-![terraform apply](Screenshots/Screenshot%202026-06-15%20154217.png)
+![terraform apply](Screenshots/16.png)
 
 **Apply outputs: `instance_id`, `vpc_id`, `website_url = http://98.81.197.201`**
 
-![apply outputs](Screenshots/Screenshot%202026-06-15%20154231.png)
+![apply outputs](Screenshots/17.png)
 
 ---
 
@@ -241,37 +243,30 @@ Confirm with `yes` — all 7 resources will be destroyed.
 
 **VPC — `my-lab-dev-vpc` Available**
 
-![vpc console](Screenshots/Screenshot%202026-06-15%20154245.png)
+![vpc console](Screenshots/1.png)
 
 **EC2 Instance — `my-lab-dev-web-server` Running on `t3.micro`**
 
-![ec2 console](Screenshots/Screenshot%202026-06-15%20154310.png)
+![ec2 console](Screenshots/2.png)
 
 **Security Group — `my-lab-dev-sg`**
 
-![sg console](Screenshots/Screenshot%202026-06-15%20154353.png)
+![sg console](Screenshots/3.png)
 
 **Internet Gateway — `my-lab-dev-igw` Attached**
 
-![igw console](Screenshots/Screenshot%202026-06-15%20154403.png)
+![igw console](Screenshots/4.png)
 
 **Subnet — `my-lab-dev-public-subnet` Available**
 
-![subnets console](Screenshots/Screenshot%202026-06-15%20154416.png)
+![subnets console](Screenshots/5.png)
 
 **Route Table — `my-lab-dev-public-rt` associated with the public subnet**
 
-![route tables console](Screenshots/Screenshot%202026-06-15%20154428.png)
+![route tables console](Screenshots/6.png)
 
 ---
 
-### 🗑️ Terraform Destroy
-
-**All 7 resources destroyed successfully**
-
-![terraform destroy](Screenshots/Screenshot%202026-06-15%20154505.png)
-
----
 
 ## 🛠️ Tech Stack
 
