@@ -1,0 +1,13 @@
+# Terraform state
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.tfstate
+
+# Terraform directory (provider cache)
+.terraform/
+
+# Terraform binary
+terraform.exe
+
+# Crash log
+crash.log
